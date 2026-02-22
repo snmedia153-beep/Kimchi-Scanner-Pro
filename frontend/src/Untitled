@@ -1,0 +1,2 @@
+
+    <AlertActiveChips :alerts="activeAlerts" @remove="removeAlert" />
